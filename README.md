@@ -3,6 +3,8 @@
 End-to-end project: synthetic supply-chain data -> cleaning -> demand forecasting
 (scikit-learn / LightGBM) -> Monte Carlo stockout-risk and cost simulation -> dashboard.
 
+**Live Demo:** https://supply-chain-risk-simulator.streamlit.app | **GitHub:** https://github.com/eliastarraf86-prog/supply-chain-risk-simulator
+
 ## Project status
 - [x] Synthetic data generator (`src/generate_data.py`)
 - [ ] Data cleaning (`src/cleaning.py`)
