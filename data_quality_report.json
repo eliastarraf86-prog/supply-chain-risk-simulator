@@ -1,0 +1,111 @@
+{
+  "raw_profile": {
+    "products": {
+      "rows": 25,
+      "null_counts": {
+        "sku_id": 0,
+        "category": 0,
+        "unit_cost": 0,
+        "selling_price": 0,
+        "holding_cost_per_day": 0,
+        "stockout_penalty_per_unit": 0
+      },
+      "negative_counts": {
+        "unit_cost": 0,
+        "selling_price": 0,
+        "holding_cost_per_day": 0,
+        "stockout_penalty_per_unit": 0
+      },
+      "duplicate_key_rows": 0
+    },
+    "suppliers": {
+      "rows": 32,
+      "null_counts": {
+        "supplier_id": 0,
+        "sku_id": 0,
+        "base_lead_time_days": 0,
+        "lead_time_std": 0,
+        "expedited_shipping_cost": 0
+      },
+      "negative_counts": {
+        "base_lead_time_days": 0,
+        "lead_time_std": 0,
+        "expedited_shipping_cost": 0
+      },
+      "duplicate_key_rows": 0
+    },
+    "daily_sales": {
+      "rows": 18323,
+      "null_counts": {
+        "date": 0,
+        "sku_id": 0,
+        "units_sold": 74,
+        "promo_flag": 0,
+        "stock_on_hand": 73
+      },
+      "negative_counts": {
+        "units_sold": 91,
+        "stock_on_hand": 54
+      },
+      "duplicate_key_rows": 73,
+      "unparseable_dates": 0
+    }
+  },
+  "cleaning_actions": {
+    "products": {
+      "rows_dropped_null_or_duplicate_sku": 0,
+      "values_imputed_with_category_median": {
+        "unit_cost": 0,
+        "selling_price": 0,
+        "holding_cost_per_day": 0,
+        "stockout_penalty_per_unit": 0
+      }
+    },
+    "suppliers": {
+      "rows_dropped_null_or_duplicate_key": 0,
+      "values_imputed_with_sku_median": {
+        "base_lead_time_days": 0,
+        "lead_time_std": 0,
+        "expedited_shipping_cost": 0
+      }
+    },
+    "daily_sales": {
+      "rows_dropped_null_or_unparseable_key": 0,
+      "rows_dropped_orphan_sku": 0,
+      "duplicate_rows_removed": 73,
+      "missing_dates_filled": 0,
+      "units_sold_imputed_ffill": 163,
+      "leading_rows_dropped_no_past_value": 1
+    }
+  },
+  "model_features": {
+    "rows": 17549,
+    "skus": 25,
+    "date_min": "2023-01-29",
+    "date_max": "2024-12-30",
+    "warmup_rows_dropped": 700,
+    "feature_columns": [
+      "day_of_week",
+      "month",
+      "is_weekend",
+      "is_holiday",
+      "lag_1",
+      "lag_7",
+      "lag_14",
+      "lag_28",
+      "roll_mean_7",
+      "roll_std_7",
+      "roll_mean_28",
+      "margin_abs",
+      "margin_pct",
+      "holding_to_stockout_ratio",
+      "promo_flag"
+    ],
+    "target": "units_sold"
+  },
+  "assertions": {
+    "no_future_information_perturbation_test": "passed",
+    "lag_and_rolling_definitions": "passed",
+    "no_nans_in_training_rows": "passed"
+  }
+}

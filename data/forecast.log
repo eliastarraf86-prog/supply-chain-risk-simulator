@@ -1,0 +1,23 @@
+2026-12-05 11:24:11,862 | Model backend: LightGBM
+2026-12-05 11:24:12,407 | Loaded model_features: 17549 rows, 2023-01-29 -> 2024-12-30
+2026-12-05 11:24:43,003 | Fold 1 [2024-10-02 -> 2024-10-31] train=15299 test=750
+  MAE   baseline(lag_7)=32.145  model(P50)=18.488
+  RMSE  baseline(lag_7)=58.990  model(P50)=35.422
+  Pinball P50=9.244  P80=7.842  P95=3.533  (baseline P50=16.073)
+  Coverage P80=80.4%  P95=93.5%
+2026-12-05 11:25:01,884 | Fold 2 [2024-11-01 -> 2024-11-30] train=16049 test=750
+  MAE   baseline(lag_7)=31.968  model(P50)=23.333
+  RMSE  baseline(lag_7)=59.142  model(P50)=47.049
+  Pinball P50=11.667  P80=9.597  P95=5.114  (baseline P50=15.984)
+  Coverage P80=77.5%  P95=91.5%
+2026-12-05 11:25:10,355 | Fold 3 [2024-12-01 -> 2024-12-30] train=16799 test=750
+  MAE   baseline(lag_7)=43.003  model(P50)=26.234
+  RMSE  baseline(lag_7)=66.886  model(P50)=44.310
+  Pinball P50=13.117  P80=11.070  P95=5.164  (baseline P50=21.501)
+  Coverage P80=78.8%  P95=91.1%
+2026-12-05 11:25:10,533 | OVERALL (out-of-fold)
+  MAE   baseline(lag_7)=35.705  model(P50)=22.685  (36.5% better)
+  RMSE  baseline(lag_7)=61.783  model(P50)=42.551
+  Pinball P50=11.343  P80=9.503  P95=4.604  (baseline P50=17.853)
+  Coverage P80=78.9% (target 80)  P95=92.0% (target 95)
+2026-12-05 11:25:18,979 | Saved 2250 rows to forecast_predictions and models to C:\Users\enta\OneDrive\Desktop\supply-chain-risk-simulator\supply-chain-risk-simulator\models
